@@ -1,0 +1,461 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1436
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.63,0:00:03.55,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:15.47,0:00:17.51,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:30.53,0:00:32.57,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:00:55.89,0:00:57.98,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:01:01.77,0:01:03.27,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:01:13.91,0:01:15.95,Default,,0,0,0,,[panting]
+Dialogue: 0,0:01:18.70,0:01:21.08,Default,,0,0,0,,{\i1}(Big Bad Harv){\i0}
+Dialogue: 0,0:01:21.12,0:01:23.37,Default,,0,0,0,,{\i1}Harvey Dent. {\i0}
+Dialogue: 0,0:01:23.42,0:01:24.76,Default,,0,0,0,,No!
+Dialogue: 0,0:01:24.79,0:01:26.04,Default,,0,0,0,,Keep away!
+Dialogue: 0,0:01:26.09,0:01:28.34,Default,,0,0,0,,Leave me alone!
+Dialogue: 0,0:01:28.38,0:01:31.17,Default,,0,0,0,,[Big Bad Harv laughs]
+Dialogue: 0,0:01:31.22,0:01:32.76,Default,,0,0,0,,{\i1}(Big Bad Harv){\i0}
+Dialogue: 0,0:01:32.80,0:01:35.34,Default,,0,0,0,,{\i1}You can't get away from me. {\i0}
+Dialogue: 0,0:01:35.39,0:01:37.60,Default,,0,0,0,,- Ahh!
+Dialogue: 0,0:01:37.64,0:01:38.77,Default,,0,0,0,,Stay away!
+Dialogue: 0,0:01:38.81,0:01:40.90,Default,,0,0,0,,I want no part of you.
+Dialogue: 0,0:01:43.85,0:01:44.73,Default,,0,0,0,,clink
+Dialogue: 0,0:01:44.77,0:01:47.10,Default,,0,0,0,,swoosh swoosh swoosh
+Dialogue: 0,0:01:48.36,0:01:49.49,Default,,0,0,0,,No!
+Dialogue: 0,0:01:50.82,0:01:52.86,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:01:53.86,0:01:57.15,Default,,0,0,0,,Stop it! Stop it, I said!
+Dialogue: 0,0:01:57.20,0:01:59.49,Default,,0,0,0,,It's time, Harvey.
+Dialogue: 0,0:01:59.54,0:02:01.25,Default,,0,0,0,,It's time.
+Dialogue: 0,0:02:02.12,0:02:03.12,Default,,0,0,0,,clink
+Dialogue: 0,0:02:03.16,0:02:05.87,Default,,0,0,0,,swoosh swoosh swoosh
+Dialogue: 0,0:02:05.92,0:02:07.21,Default,,0,0,0,,No!
+Dialogue: 0,0:02:07.25,0:02:08.54,Default,,0,0,0,,[light switch clicks]
+Dialogue: 0,0:02:08.59,0:02:09.88,Default,,0,0,0,,[panting]
+Dialogue: 0,0:02:09.92,0:02:11.30,Default,,0,0,0,,It's time, Harvey.
+Dialogue: 0,0:02:11.34,0:02:13.01,Default,,0,0,0,,It's time.
+Dialogue: 0,0:02:13.05,0:02:15.84,Default,,0,0,0,,[pants]
+Dialogue: 0,0:02:15.89,0:02:17.35,Default,,0,0,0,,...it's you.
+Dialogue: 0,0:02:17.39,0:02:19.60,Default,,0,0,0,,- Are you okay, Harvey?
+Dialogue: 0,0:02:19.64,0:02:21.27,Default,,0,0,0,,Must have fallen asleep.
+Dialogue: 0,0:02:21.31,0:02:24.40,Default,,0,0,0,,Phew! Had a bad dream.
+Dialogue: 0,0:02:24.44,0:02:26.78,Default,,0,0,0,,Well, you better wake up.
+Dialogue: 0,0:02:26.81,0:02:28.90,Default,,0,0,0,,They started the raid.
+Dialogue: 0,0:02:29.90,0:02:30.90,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:02:35.11,0:02:37.15,Default,,0,0,0,,[sirens blaring]
+Dialogue: 0,0:02:38.95,0:02:41.45,Default,,0,0,0,,[Gordon on speaker]
+Dialogue: 0,0:02:41.50,0:02:43.42,Default,,0,0,0,,We have you surrounded.
+Dialogue: 0,0:02:43.46,0:02:46.09,Default,,0,0,0,,Come out with your hands up
+Dialogue: 0,0:02:46.13,0:02:48.26,Default,,0,0,0,,Pound tar, Gordon!
+Dialogue: 0,0:02:49.25,0:02:50.88,Default,,0,0,0,,Hey, Jim. How's it going?
+Dialogue: 0,0:02:50.92,0:02:53.09,Default,,0,0,0,,[gunfire]
+Dialogue: 0,0:02:53.13,0:02:54.63,Default,,0,0,0,,Could be better.
+Dialogue: 0,0:02:54.68,0:02:57.39,Default,,0,0,0,,Sir, the SWAT team is in place.
+Dialogue: 0,0:02:57.43,0:02:59.93,Default,,0,0,0,,Alright.
+Dialogue: 0,0:03:01.56,0:03:04.65,Default,,0,0,0,,This ought to blow a hole
+Dialogue: 0,0:03:04.69,0:03:06.78,Default,,0,0,0,,Help me get it up
+Dialogue: 0,0:03:09.06,0:03:10.77,Default,,0,0,0,,Hey! They're starting to move!
+Dialogue: 0,0:03:10.82,0:03:14.32,Default,,0,0,0,,Let 'em try. There ain't
+Dialogue: 0,0:03:14.36,0:03:16.45,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:03:19.32,0:03:20.36,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:03:24.20,0:03:25.66,Default,,0,0,0,,Um...
+Dialogue: 0,0:03:25.71,0:03:27.46,Default,,0,0,0,,Oh, Frankie...
+Dialogue: 0,0:03:27.50,0:03:29.88,Default,,0,0,0,,All units stand by.
+Dialogue: 0,0:03:29.92,0:03:31.76,Default,,0,0,0,,Get ready... set...
+Dialogue: 0,0:03:31.80,0:03:33.05,Default,,0,0,0,,[men groaning]
+Dialogue: 0,0:03:33.09,0:03:34.26,Default,,0,0,0,,[all gasp]
+Dialogue: 0,0:03:34.30,0:03:35.68,Default,,0,0,0,,[glass shatters]
+Dialogue: 0,0:03:35.72,0:03:37.10,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:03:37.13,0:03:38.34,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:03:38.39,0:03:41.10,Default,,0,0,0,,- Ahh! Ugh!
+Dialogue: 0,0:03:41.14,0:03:43.31,Default,,0,0,0,,- 'It's him!'
+Dialogue: 0,0:03:43.35,0:03:44.81,Default,,0,0,0,,bang
+Dialogue: 0,0:03:44.85,0:03:46.19,Default,,0,0,0,,swoosh
+Dialogue: 0,0:03:46.23,0:03:47.69,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:03:50.94,0:03:52.15,Default,,0,0,0,,[crash]
+Dialogue: 0,0:03:52.19,0:03:53.98,Default,,0,0,0,,[screams]
+Dialogue: 0,0:03:54.03,0:03:55.70,Default,,0,0,0,,bam bam bam
+Dialogue: 0,0:03:55.74,0:03:57.28,Default,,0,0,0,,What's going on in there?
+Dialogue: 0,0:03:57.32,0:03:59.78,Default,,0,0,0,,Looks like they've got a case
+Dialogue: 0,0:03:59.82,0:04:01.20,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:04:01.24,0:04:03.16,Default,,0,0,0,,- 'We give up!'
+Dialogue: 0,0:04:03.20,0:04:04.83,Default,,0,0,0,,Help!
+Dialogue: 0,0:04:04.87,0:04:06.91,Default,,0,0,0,,Come on, come on, will you?
+Dialogue: 0,0:04:11.04,0:04:13.38,Default,,0,0,0,,As your district attorney,
+Dialogue: 0,0:04:13.42,0:04:15.42,Default,,0,0,0,,Commissioner Gordon
+Dialogue: 0,0:04:15.46,0:04:16.63,Default,,0,0,0,,for their fine work.
+Dialogue: 0,0:04:20.39,0:04:21.81,Default,,0,0,0,,And thank you.
+Dialogue: 0,0:04:21.85,0:04:23.48,Default,,0,0,0,,Mr. Dent, is it true
+Dialogue: 0,0:04:23.51,0:04:24.68,Default,,0,0,0,,who planned this raid?
+Dialogue: 0,0:04:24.72,0:04:26.26,Default,,0,0,0,,Yes, and I'm glad to say
+Dialogue: 0,0:04:26.31,0:04:27.90,Default,,0,0,0,,that another one
+Dialogue: 0,0:04:27.94,0:04:29.78,Default,,0,0,0,,criminal rings
+Dialogue: 0,0:04:29.81,0:04:31.48,Default,,0,0,0,,[camera shutters clicking]
+Dialogue: 0,0:04:31.52,0:04:33.90,Default,,0,0,0,,As I stated
+Dialogue: 0,0:04:33.94,0:04:36.48,Default,,0,0,0,,...I will not rest
+Dialogue: 0,0:04:36.53,0:04:39.20,Default,,0,0,0,,has been de-Thorned
+Dialogue: 0,0:04:39.24,0:04:41.12,Default,,0,0,0,,[all applauding]
+Dialogue: 0,0:04:41.16,0:04:42.58,Default,,0,0,0,,You talk big, pretty boy
+Dialogue: 0,0:04:42.62,0:04:44.41,Default,,0,0,0,,but you ain't gonna be
+Dialogue: 0,0:04:44.45,0:04:46.54,Default,,0,0,0,,gets through with you.
+Dialogue: 0,0:04:47.04,0:04:49.25,Default,,0,0,0,,splash
+Dialogue: 0,0:04:49.29,0:04:52.75,Default,,0,0,0,,He chews up and spits out creeps
+Dialogue: 0,0:04:52.79,0:04:54.79,Default,,0,0,0,,Alright,
+Dialogue: 0,0:04:54.84,0:04:56.93,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:04:57.59,0:04:59.63,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:05:00.59,0:05:01.63,Default,,0,0,0,,[yells]
+Dialogue: 0,0:05:03.89,0:05:04.98,Default,,0,0,0,,Hey!
+Dialogue: 0,0:05:06.77,0:05:09.40,Default,,0,0,0,,You little weasel.
+Dialogue: 0,0:05:09.43,0:05:12.10,Default,,0,0,0,,Help! Get him off.
+Dialogue: 0,0:05:12.15,0:05:13.57,Default,,0,0,0,,Someone get him off me!
+Dialogue: 0,0:05:13.61,0:05:15.53,Default,,0,0,0,,Hey, give me some help here.
+Dialogue: 0,0:05:15.57,0:05:17.95,Default,,0,0,0,,Kick mud in my face, will you?
+Dialogue: 0,0:05:17.99,0:05:19.16,Default,,0,0,0,,Help!
+Dialogue: 0,0:05:20.86,0:05:23.45,Default,,0,0,0,,Harvey! Get a hold of yourself.
+Dialogue: 0,0:05:24.87,0:05:26.54,Default,,0,0,0,,Jim, I...
+Dialogue: 0,0:05:26.58,0:05:28.21,Default,,0,0,0,,Uh... I...
+Dialogue: 0,0:05:29.25,0:05:31.34,Default,,0,0,0,,[indistinct radio chatter]
+Dialogue: 0,0:05:33.42,0:05:36.09,Default,,0,0,0,,Come on. You don't need
+Dialogue: 0,0:05:36.13,0:05:37.51,Default,,0,0,0,,The guy's a maniac!
+Dialogue: 0,0:05:37.55,0:05:39.64,Default,,0,0,0,,He's the one
+Dialogue: 0,0:05:41.42,0:05:43.71,Default,,0,0,0,,What in the name of heaven
+Dialogue: 0,0:05:43.76,0:05:45.64,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:05:45.68,0:05:48.18,Default,,0,0,0,,I guess he just pressed
+Dialogue: 0,0:05:48.22,0:05:51.27,Default,,0,0,0,,- Hm.
+Dialogue: 0,0:05:51.31,0:05:53.90,Default,,0,0,0,,(woman on TV)
+Dialogue: 0,0:05:53.94,0:05:56.15,Default,,0,0,0,,as police intercepted
+Dialogue: 0,0:05:56.19,0:05:58.15,Default,,0,0,0,,which District Attorney
+Dialogue: 0,0:05:58.19,0:06:01.11,Default,,0,0,0,,'is trying to connect
+Dialogue: 0,0:06:01.15,0:06:03.28,Default,,0,0,0,,Hey, nice tie, boss.
+Dialogue: 0,0:06:03.32,0:06:05.61,Default,,0,0,0,,(woman on TV)
+Dialogue: 0,0:06:05.66,0:06:08.33,Default,,0,0,0,,'earned a new nickname tonight,
+Dialogue: 0,0:06:08.37,0:06:10.62,Default,,0,0,0,,'when he attacked one
+Dialogue: 0,0:06:10.66,0:06:13.29,Default,,0,0,0,,Get him off! He's crazy!
+Dialogue: 0,0:06:13.33,0:06:15.62,Default,,0,0,0,,My, this guy is crazy.
+Dialogue: 0,0:06:15.67,0:06:18.30,Default,,0,0,0,,Yeah, crazy like a fox.
+Dialogue: 0,0:06:18.34,0:06:22.18,Default,,0,0,0,,That little tantrum probably
+Dialogue: 0,0:06:22.22,0:06:25.76,Default,,0,0,0,,So, how about we see how far
+Dialogue: 0,0:06:25.80,0:06:28.35,Default,,0,0,0,,And bring the heat
+Dialogue: 0,0:06:28.39,0:06:32.19,Default,,0,0,0,,Unh-uh. I want this one
+Dialogue: 0,0:06:32.23,0:06:35.82,Default,,0,0,0,,We need to dig up some dirt
+Dialogue: 0,0:06:35.85,0:06:38.60,Default,,0,0,0,,Something really juicy.
+Dialogue: 0,0:06:38.65,0:06:40.90,Default,,0,0,0,,Well, I'm afraid
+Dialogue: 0,0:06:40.94,0:06:43.74,Default,,0,0,0,,Dent's so clean, he squeaks.
+Dialogue: 0,0:06:43.78,0:06:46.03,Default,,0,0,0,,Just stay on his tail,
+Dialogue: 0,0:06:46.07,0:06:48.32,Default,,0,0,0,,All men have something
+Dialogue: 0,0:06:48.37,0:06:50.41,Default,,0,0,0,,'The brighter the picture... '
+Dialogue: 0,0:06:50.45,0:06:52.54,Default,,0,0,0,,'... the darker the negative. '
+Dialogue: 0,0:06:54.79,0:06:56.29,Default,,0,0,0,,[audience applauding]
+Dialogue: 0,0:07:07.05,0:07:08.89,Default,,0,0,0,,If we want this city safe again
+Dialogue: 0,0:07:08.93,0:07:11.64,Default,,0,0,0,,then we have come down hard
+Dialogue: 0,0:07:11.68,0:07:13.43,Default,,0,0,0,,I will not see the people
+Dialogue: 0,0:07:13.47,0:07:14.89,Default,,0,0,0,,Bruce, it was so nice of you
+Dialogue: 0,0:07:14.94,0:07:17.03,Default,,0,0,0,,to sponsor
+Dialogue: 0,0:07:17.06,0:07:19.06,Default,,0,0,0,,Well, Harvey and I go way back.
+Dialogue: 0,0:07:19.11,0:07:22.07,Default,,0,0,0,,He's a great DA,
+Dialogue: 0,0:07:22.11,0:07:26.36,Default,,0,0,0,,Though lately,
+Dialogue: 0,0:07:26.41,0:07:29.08,Default,,0,0,0,,Is he alright, Grace?
+Dialogue: 0,0:07:29.12,0:07:30.91,Default,,0,0,0,,I think the pressures
+Dialogue: 0,0:07:30.95,0:07:33.08,Default,,0,0,0,,get to him sometimes,
+Dialogue: 0,0:07:33.12,0:07:35.41,Default,,0,0,0,,Yeah, I guess so.
+Dialogue: 0,0:07:35.46,0:07:37.67,Default,,0,0,0,,Lately he doesn't seem himself.
+Dialogue: 0,0:07:37.71,0:07:40.05,Default,,0,0,0,,Oh, Mr. Dent,
+Dialogue: 0,0:07:40.09,0:07:43.14,Default,,0,0,0,,that I voted
+Dialogue: 0,0:07:43.17,0:07:45.97,Default,,0,0,0,,Well, ma'am, I trust it was
+Dialogue: 0,0:07:46.01,0:07:47.89,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:07:47.93,0:07:50.43,Default,,0,0,0,,(Grace)
+Dialogue: 0,0:07:50.47,0:07:54.77,Default,,0,0,0,,When are you going to marry
+Dialogue: 0,0:07:54.81,0:07:57.35,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:07:57.39,0:07:59.18,Default,,0,0,0,,Better marry her soon, Harv
+Dialogue: 0,0:07:59.23,0:08:01.36,Default,,0,0,0,,or I just might
+Dialogue: 0,0:08:01.40,0:08:03.49,Default,,0,0,0,,You do and I'll prosecute.
+Dialogue: 0,0:08:03.52,0:08:05.61,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:08:06.82,0:08:09.61,Default,,0,0,0,,Harvey,
+Dialogue: 0,0:08:09.66,0:08:12.25,Default,,0,0,0,,The judge just threw out
+Dialogue: 0,0:08:12.28,0:08:14.03,Default,,0,0,0,,Bu... But why?
+Dialogue: 0,0:08:14.08,0:08:15.92,Default,,0,0,0,,(Carlos)
+Dialogue: 0,0:08:15.95,0:08:17.41,Default,,0,0,0,,'The judge said
+Dialogue: 0,0:08:17.46,0:08:20.25,Default,,0,0,0,,- 'He had to let them go. '
+Dialogue: 0,0:08:20.29,0:08:22.88,Default,,0,0,0,,Bu... But...
+Dialogue: 0,0:08:22.92,0:08:26.72,Default,,0,0,0,,No! I spent three months
+Dialogue: 0,0:08:26.76,0:08:28.18,Default,,0,0,0,,He can't overturn!
+Dialogue: 0,0:08:28.22,0:08:31.39,Default,,0,0,0,,(Big Bad Harv)
+Dialogue: 0,0:08:31.43,0:08:33.10,Default,,0,0,0,,Like all the rest!
+Dialogue: 0,0:08:33.14,0:08:34.68,Default,,0,0,0,,[shatters]
+Dialogue: 0,0:08:37.73,0:08:40.57,Default,,0,0,0,,Harv, take it easy,
+Dialogue: 0,0:08:40.60,0:08:42.48,Default,,0,0,0,,doesn't go over well
+Dialogue: 0,0:08:42.56,0:08:45.56,Default,,0,0,0,,Let go of me, you rich twit!
+Dialogue: 0,0:08:45.61,0:08:47.90,Default,,0,0,0,,- Huh!
+Dialogue: 0,0:08:49.86,0:08:51.61,Default,,0,0,0,,G-Grace? Bruce?
+Dialogue: 0,0:08:51.66,0:08:54.58,Default,,0,0,0,,Ah. I'm sorry,
+Dialogue: 0,0:08:54.62,0:08:56.79,Default,,0,0,0,,Excuse me.
+Dialogue: 0,0:08:56.83,0:08:58.67,Default,,0,0,0,,[indistinct murmurs]
+Dialogue: 0,0:09:08.42,0:09:10.96,Default,,0,0,0,,I just flew off the handle,
+Dialogue: 0,0:09:11.01,0:09:13.05,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:09:13.09,0:09:16.97,Default,,0,0,0,,Harvey, you didn't just lose
+Dialogue: 0,0:09:17.02,0:09:18.60,Default,,0,0,0,,You were like another person.
+Dialogue: 0,0:09:18.64,0:09:20.52,Default,,0,0,0,,I said I was sorry.
+Dialogue: 0,0:09:20.56,0:09:22.15,Default,,0,0,0,,Maybe you should get some help.
+Dialogue: 0,0:09:22.19,0:09:24.69,Default,,0,0,0,,- He already is.
+Dialogue: 0,0:09:24.73,0:09:26.94,Default,,0,0,0,,Darling, Bruce is your friend.
+Dialogue: 0,0:09:26.98,0:09:28.36,Default,,0,0,0,,Don't be embarrassed.
+Dialogue: 0,0:09:28.40,0:09:30.44,Default,,0,0,0,,Lots of people see
+Dialogue: 0,0:09:30.49,0:09:32.53,Default,,0,0,0,,Not when they're running
+Dialogue: 0,0:09:32.57,0:09:35.16,Default,,0,0,0,,You know how some voters
+Dialogue: 0,0:09:35.20,0:09:38.75,Default,,0,0,0,,Well, I, for one,
+Dialogue: 0,0:09:38.79,0:09:41.42,Default,,0,0,0,,It takes a strong man
+Dialogue: 0,0:09:41.46,0:09:44.63,Default,,0,0,0,,Yeah, yeah, just keep it
+Dialogue: 0,0:09:44.67,0:09:47.55,Default,,0,0,0,,Don't worry,
+Dialogue: 0,0:09:47.59,0:09:49.84,Default,,0,0,0,,it's how to keep a secret.
+Dialogue: 0,0:09:49.88,0:09:51.76,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:09:53.84,0:09:55.88,Default,,0,0,0,,[rain pattering]
+Dialogue: 0,0:09:57.10,0:09:59.39,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:09:59.43,0:10:01.93,Default,,0,0,0,,(Nora)
+Dialogue: 0,0:10:01.98,0:10:03.65,Default,,0,0,0,,'Can you hear me?'
+Dialogue: 0,0:10:03.69,0:10:05.40,Default,,0,0,0,,Mm-hm.
+Dialogue: 0,0:10:10.03,0:10:11.95,Default,,0,0,0,,Good. Now, Harvey...
+Dialogue: 0,0:10:11.99,0:10:15.04,Default,,0,0,0,,I would like to speak
+Dialogue: 0,0:10:15.07,0:10:18.78,Default,,0,0,0,,I would like to talk
+Dialogue: 0,0:10:18.83,0:10:20.29,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:10:20.33,0:10:22.33,Default,,0,0,0,,I don't think
+Dialogue: 0,0:10:22.37,0:10:24.96,Default,,0,0,0,,He must if we are to help you.
+Dialogue: 0,0:10:25.00,0:10:26.54,Default,,0,0,0,,Please try.
+Dialogue: 0,0:10:27.67,0:10:29.76,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:10:34.55,0:10:36.64,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:10:39.85,0:10:40.81,Default,,0,0,0,,clink
+Dialogue: 0,0:10:40.85,0:10:42.98,Default,,0,0,0,,swoosh swoosh swoosh
+Dialogue: 0,0:10:44.85,0:10:46.60,Default,,0,0,0,,Big Bad Harv?
+Dialogue: 0,0:10:46.65,0:10:49.15,Default,,0,0,0,,(Big Bad Harv)
+Dialogue: 0,0:10:49.19,0:10:51.19,Default,,0,0,0,,It appears you and Harvey
+Dialogue: 0,0:10:51.23,0:10:52.82,Default,,0,0,0,,are having trouble again.
+Dialogue: 0,0:10:52.86,0:10:54.36,Default,,0,0,0,,The guy's a wimp.
+Dialogue: 0,0:10:54.40,0:10:57.61,Default,,0,0,0,,Well,
+Dialogue: 0,0:10:57.66,0:10:59.08,Default,,0,0,0,,When he was young
+Dialogue: 0,0:10:59.12,0:11:00.70,Default,,0,0,0,,he felt very guilty
+Dialogue: 0,0:11:00.74,0:11:02.53,Default,,0,0,0,,about his angry feelings.
+Dialogue: 0,0:11:02.58,0:11:04.17,Default,,0,0,0,,So guilty
+Dialogue: 0,0:11:04.21,0:11:06.09,Default,,0,0,0,,that he hid them deep inside
+Dialogue: 0,0:11:06.12,0:11:08.12,Default,,0,0,0,,until they became an illness.
+Dialogue: 0,0:11:08.17,0:11:10.17,Default,,0,0,0,,You, Big Bad Harv
+Dialogue: 0,0:11:10.21,0:11:13.38,Default,,0,0,0,,represent these angry feelings.
+Dialogue: 0,0:11:13.42,0:11:15.30,Default,,0,0,0,,Everyone feels anger
+Dialogue: 0,0:11:15.34,0:11:16.88,Default,,0,0,0,,and it does no harm
+Dialogue: 0,0:11:16.93,0:11:20.60,Default,,0,0,0,,as long as it doesn't result
+Dialogue: 0,0:11:20.64,0:11:22.60,Default,,0,0,0,,Once Harvey understands this--
+Dialogue: 0,0:11:22.64,0:11:25.56,Default,,0,0,0,,Then maybe I'll go away...
+Dialogue: 0,0:11:25.60,0:11:26.81,Default,,0,0,0,,...right?
+Dialogue: 0,0:11:26.85,0:11:28.23,Default,,0,0,0,,Well...
+Dialogue: 0,0:11:28.27,0:11:30.98,Default,,0,0,0,,- Huh!
+Dialogue: 0,0:11:31.02,0:11:33.77,Default,,0,0,0,,If anyone's leaving,
+Dialogue: 0,0:11:33.82,0:11:34.86,Default,,0,0,0,,swoosh
+Dialogue: 0,0:11:34.90,0:11:36.61,Default,,0,0,0,,[glass shatters]
+Dialogue: 0,0:11:37.82,0:11:39.86,Default,,0,0,0,,And maybe you with him.
+Dialogue: 0,0:11:40.83,0:11:42.87,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:11:42.91,0:11:44.54,Default,,0,0,0,,[snap fingers]
+Dialogue: 0,0:11:44.58,0:11:46.62,Default,,0,0,0,,[groans]
+Dialogue: 0,0:11:53.42,0:11:54.51,Default,,0,0,0,,[Harvey gasps]
+Dialogue: 0,0:11:54.55,0:11:56.55,Default,,0,0,0,,(Harvey)
+Dialogue: 0,0:11:56.59,0:11:58.18,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:11:58.22,0:11:59.56,Default,,0,0,0,,Not you...
+Dialogue: 0,0:11:59.59,0:12:01.68,Default,,0,0,0,,...but your other personality.
+Dialogue: 0,0:12:01.72,0:12:03.72,Default,,0,0,0,,It's stronger
+Dialogue: 0,0:12:03.76,0:12:05.35,Default,,0,0,0,,What am I gonna do?
+Dialogue: 0,0:12:05.39,0:12:08.10,Default,,0,0,0,,I've always been able
+Dialogue: 0,0:12:08.14,0:12:10.93,Default,,0,0,0,,Harvey,
+Dialogue: 0,0:12:10.98,0:12:12.23,Default,,0,0,0,,to the psychiatric ward
+Dialogue: 0,0:12:12.27,0:12:14.94,Default,,0,0,0,,over at County General
+Dialogue: 0,0:12:14.98,0:12:16.27,Default,,0,0,0,,No way, doc.
+Dialogue: 0,0:12:16.32,0:12:18.24,Default,,0,0,0,,You know I'm trying
+Dialogue: 0,0:12:18.28,0:12:21.03,Default,,0,0,0,,You're also trying
+Dialogue: 0,0:12:21.07,0:12:23.07,Default,,0,0,0,,Isn't there any other way?
+Dialogue: 0,0:12:23.12,0:12:24.29,Default,,0,0,0,,Please!
+Dialogue: 0,0:12:24.33,0:12:25.75,Default,,0,0,0,,Well, I suppose if you cut back
+Dialogue: 0,0:12:25.79,0:12:28.88,Default,,0,0,0,,on campaigning
+Dialogue: 0,0:12:28.92,0:12:30.26,Default,,0,0,0,,we might be able to--
+Dialogue: 0,0:12:30.29,0:12:31.79,Default,,0,0,0,,Great. I'll do it.
+Dialogue: 0,0:12:31.83,0:12:34.92,Default,,0,0,0,,You just set up the schedule
+Dialogue: 0,0:12:34.96,0:12:37.38,Default,,0,0,0,,'Just so long as we keep all
+Dialogue: 0,0:12:37.42,0:12:39.46,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:12:46.02,0:12:48.11,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:12:51.48,0:12:52.81,Default,,0,0,0,,Uh, ladies and gentlemen
+Dialogue: 0,0:12:52.86,0:12:54.36,Default,,0,0,0,,according to the latest count
+Dialogue: 0,0:12:54.40,0:12:56.24,Default,,0,0,0,,Harvey Dent
+Dialogue: 0,0:12:56.28,0:12:59.16,Default,,0,0,0,,from the people of Gotham City
+Dialogue: 0,0:12:59.20,0:13:01.24,Default,,0,0,0,,[all applauding]
+Dialogue: 0,0:13:04.78,0:13:08.16,Default,,0,0,0,,Now, now, let's wait
+Dialogue: 0,0:13:09.75,0:13:11.46,Default,,0,0,0,,Congratulations, Harv.
+Dialogue: 0,0:13:11.50,0:13:14.04,Default,,0,0,0,,You're looking pretty calm
+Dialogue: 0,0:13:14.09,0:13:15.68,Default,,0,0,0,,I told you
+Dialogue: 0,0:13:15.71,0:13:17.67,Default,,0,0,0,,In fact,
+Dialogue: 0,0:13:17.71,0:13:20.84,Default,,0,0,0,,I might announce a certain
+Dialogue: 0,0:13:20.88,0:13:23.47,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:13:23.51,0:13:26.35,Default,,0,0,0,,It's part
+Dialogue: 0,0:13:29.68,0:13:31.64,Default,,0,0,0,,(Carlos)
+Dialogue: 0,0:13:31.69,0:13:34.15,Default,,0,0,0,,- Phone call.
+Dialogue: 0,0:13:34.19,0:13:35.94,Default,,0,0,0,,I'll be right back.
+Dialogue: 0,0:13:37.19,0:13:39.61,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:13:39.65,0:13:40.98,Default,,0,0,0,,[door creaks]
+Dialogue: 0,0:13:43.28,0:13:46.78,Default,,0,0,0,,- Hello.
+Dialogue: 0,0:13:46.83,0:13:48.50,Default,,0,0,0,,(Thorne over phone)
+Dialogue: 0,0:13:48.54,0:13:50.79,Default,,0,0,0,,'Rupert Thorne. '
+Dialogue: 0,0:13:50.83,0:13:52.29,Default,,0,0,0,,What do you want, you slime?
+Dialogue: 0,0:13:52.33,0:13:54.37,Default,,0,0,0,,Now, now, is that any way
+Dialogue: 0,0:13:54.42,0:13:57.67,Default,,0,0,0,,to talk to a man
+Dialogue: 0,0:13:57.71,0:14:00.80,Default,,0,0,0,,I'm not interested
+Dialogue: 0,0:14:00.84,0:14:02.97,Default,,0,0,0,,Oh, I think you will be
+Dialogue: 0,0:14:03.01,0:14:05.01,Default,,0,0,0,,unless, of course,
+Dialogue: 0,0:14:05.05,0:14:07.18,Default,,0,0,0,,with Big Bad Harv.
+Dialogue: 0,0:14:07.22,0:14:10.97,Default,,0,0,0,,'Or perhaps you'd prefer
+Dialogue: 0,0:14:11.02,0:14:12.31,Default,,0,0,0,,What do you want?
+Dialogue: 0,0:14:12.35,0:14:14.44,Default,,0,0,0,,'There's a limo waiting
+Dialogue: 0,0:14:14.48,0:14:18.15,Default,,0,0,0,,'Take it. While you still
+Dialogue: 0,0:14:19.86,0:14:21.70,Default,,0,0,0,,Darling, is something wrong?
+Dialogue: 0,0:14:21.74,0:14:24.03,Default,,0,0,0,,No. I have to see someone.
+Dialogue: 0,0:14:24.07,0:14:26.11,Default,,0,0,0,,Would you mind looking
+Dialogue: 0,0:14:26.16,0:14:27.62,Default,,0,0,0,,But the returns
+Dialogue: 0,0:14:27.66,0:14:29.70,Default,,0,0,0,,I won't be long.
+Dialogue: 0,0:14:31.95,0:14:33.99,Default,,0,0,0,,[both chuckling]
+Dialogue: 0,0:14:35.08,0:14:37.42,Default,,0,0,0,,- Huh? But wait.
+Dialogue: 0,0:14:37.46,0:14:39.21,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:14:39.25,0:14:41.00,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:14:41.05,0:14:42.47,Default,,0,0,0,,Hey, Harv, what's up?
+Dialogue: 0,0:14:42.51,0:14:45.18,Default,,0,0,0,,Uh, a surprise meeting,
+Dialogue: 0,0:14:45.22,0:14:46.56,Default,,0,0,0,,Now? With who?
+Dialogue: 0,0:14:46.59,0:14:48.47,Default,,0,0,0,,Just mind your own business,
+Dialogue: 0,0:14:48.51,0:14:49.89,Default,,0,0,0,,You're in trouble,
+Dialogue: 0,0:14:49.93,0:14:52.77,Default,,0,0,0,,My friend,
+Dialogue: 0,0:14:57.23,0:14:59.32,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:15:08.45,0:15:09.83,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:15:09.87,0:15:11.16,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:15:19.84,0:15:22.09,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:15:27.22,0:15:29.51,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:15:41.98,0:15:43.36,Default,,0,0,0,,click
+Dialogue: 0,0:15:46.24,0:15:48.03,Default,,0,0,0,,bang
+Dialogue: 0,0:15:48.07,0:15:50.16,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:15:51.49,0:15:53.49,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:15:55.87,0:15:57.46,Default,,0,0,0,,swoosh
+Dialogue: 0,0:15:57.50,0:15:59.17,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:15:59.21,0:16:00.25,Default,,0,0,0,,click
+Dialogue: 0,0:16:02.84,0:16:03.88,Default,,0,0,0,,click
+Dialogue: 0,0:16:03.92,0:16:05.96,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:16:07.09,0:16:08.47,Default,,0,0,0,,swoosh
+Dialogue: 0,0:16:13.51,0:16:14.68,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:16:14.72,0:16:16.72,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:16:22.65,0:16:24.32,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:16:24.36,0:16:26.32,Default,,0,0,0,,(Harvey)
+Dialogue: 0,0:16:26.36,0:16:27.99,Default,,0,0,0,,'is pretty low, Thorne. '
+Dialogue: 0,0:16:28.03,0:16:29.99,Default,,0,0,0,,Even for a swine like you.
+Dialogue: 0,0:16:30.03,0:16:33.41,Default,,0,0,0,,(Thorne)
+Dialogue: 0,0:16:33.45,0:16:34.91,Default,,0,0,0,,Listen to this, boys.
+Dialogue: 0,0:16:34.95,0:16:37.16,Default,,0,0,0,,It says here,
+Dialogue: 0,0:16:37.20,0:16:38.83,Default,,0,0,0,,"he was bothered by a bully.
+Dialogue: 0,0:16:38.87,0:16:41.62,Default,,0,0,0,,"Every day the bully
+Dialogue: 0,0:16:41.67,0:16:42.96,Default,,0,0,0,,"until one day, little Harvey
+Dialogue: 0,0:16:43.00,0:16:45.63,Default,,0,0,0,,got so mad he slugged him one. "
+Dialogue: 0,0:16:45.67,0:16:48.01,Default,,0,0,0,,- Ooh!
+Dialogue: 0,0:16:48.05,0:16:50.09,Default,,0,0,0,,(Thorne)
+Dialogue: 0,0:16:50.13,0:16:52.76,Default,,0,0,0,,'"which made little Harvey
+Dialogue: 0,0:16:52.80,0:16:56.47,Default,,0,0,0,,until he heard the bully
+Dialogue: 0,0:16:56.52,0:16:58.23,Default,,0,0,0,,That was some punch.
+Dialogue: 0,0:16:58.27,0:17:00.27,Default,,0,0,0,,[Thorne laughing]
+Dialogue: 0,0:17:00.31,0:17:03.52,Default,,0,0,0,,Except the guy was in the
+Dialogue: 0,0:17:03.56,0:17:04.77,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:17:04.82,0:17:07.41,Default,,0,0,0,,'"But poor Harvey
+Dialogue: 0,0:17:07.44,0:17:10.03,Default,,0,0,0,,'"he never showed
+Dialogue: 0,0:17:10.07,0:17:11.28,Default,,0,0,0,,'"And that was the start
+Dialogue: 0,0:17:11.32,0:17:14.78,Default,,0,0,0,,of Big Bad Harv. "'
+Dialogue: 0,0:17:14.83,0:17:16.33,Default,,0,0,0,,[Thorne laughs]
+Dialogue: 0,0:17:16.37,0:17:17.75,Default,,0,0,0,,What do you want?
+Dialogue: 0,0:17:17.79,0:17:21.04,Default,,0,0,0,,Just a few favors
+Dialogue: 0,0:17:21.08,0:17:22.58,Default,,0,0,0,,You're dreaming.
+Dialogue: 0,0:17:22.63,0:17:24.63,Default,,0,0,0,,Otherwise,
+Dialogue: 0,0:17:24.67,0:17:27.13,Default,,0,0,0,,I'd feel compelled
+Dialogue: 0,0:17:27.17,0:17:29.38,Default,,0,0,0,,'After all, the people
+Dialogue: 0,0:17:29.42,0:17:30.88,Default,,0,0,0,,'to know the kind of person'
+Dialogue: 0,0:17:30.93,0:17:34.89,Default,,0,0,0,,'or should I say persons
+Dialogue: 0,0:17:35.76,0:17:36.64,Default,,0,0,0,,clink
+Dialogue: 0,0:17:36.68,0:17:38.43,Default,,0,0,0,,swoosh swoosh swoosh
+Dialogue: 0,0:17:38.47,0:17:40.60,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:17:47.94,0:17:49.82,Default,,0,0,0,,So, what do you say, Harvey?
+Dialogue: 0,0:17:49.86,0:17:51.95,Default,,0,0,0,,Do we have a deal?
+Dialogue: 0,0:17:56.62,0:17:58.29,Default,,0,0,0,,(Big Bad Harv)
+Dialogue: 0,0:17:58.33,0:18:00.62,Default,,0,0,0,,What's that?
+Dialogue: 0,0:18:00.66,0:18:03.33,Default,,0,0,0,,You're talking
+Dialogue: 0,0:18:03.37,0:18:04.75,Default,,0,0,0,,[screams]
+Dialogue: 0,0:18:04.79,0:18:06.54,Default,,0,0,0,,[all grunting]
+Dialogue: 0,0:18:06.59,0:18:08.72,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:18:11.01,0:18:11.89,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:18:11.93,0:18:14.06,Default,,0,0,0,,Get off of me!
+Dialogue: 0,0:18:15.60,0:18:17.48,Default,,0,0,0,,No, Dent!
+Dialogue: 0,0:18:17.51,0:18:19.55,Default,,0,0,0,,Let's get out of here.
+Dialogue: 0,0:18:19.60,0:18:21.06,Default,,0,0,0,,Get away from me!
+Dialogue: 0,0:18:21.10,0:18:23.56,Default,,0,0,0,,Thorne is mine!
+Dialogue: 0,0:18:23.60,0:18:24.73,Default,,0,0,0,,Get them!
+Dialogue: 0,0:18:25.94,0:18:27.44,Default,,0,0,0,,- Come on. Get 'em!
+Dialogue: 0,0:18:27.48,0:18:29.19,Default,,0,0,0,,I've got em!
+Dialogue: 0,0:18:29.23,0:18:30.98,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:31.03,0:18:32.49,Default,,0,0,0,,Get 'em!
+Dialogue: 0,0:18:34.82,0:18:36.11,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:18:36.16,0:18:37.91,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:37.95,0:18:39.70,Default,,0,0,0,,[growling]
+Dialogue: 0,0:18:39.74,0:18:41.28,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:41.33,0:18:43.42,Default,,0,0,0,,[all grunting]
+Dialogue: 0,0:18:48.42,0:18:50.67,Default,,0,0,0,,pow pow pow
+Dialogue: 0,0:18:50.71,0:18:52.75,Default,,0,0,0,,wham wham wham
+Dialogue: 0,0:18:53.67,0:18:55.34,Default,,0,0,0,,Wild!
+Dialogue: 0,0:18:56.76,0:18:58.39,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:58.43,0:19:00.68,Default,,0,0,0,,[screams]
+Dialogue: 0,0:19:00.72,0:19:01.81,Default,,0,0,0,,[groans]
+Dialogue: 0,0:19:03.56,0:19:05.69,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:19:08.86,0:19:10.28,Default,,0,0,0,,Give me that file!
+Dialogue: 0,0:19:15.82,0:19:18.36,Default,,0,0,0,,- I'll get him.
+Dialogue: 0,0:19:18.41,0:19:20.33,Default,,0,0,0,,[gunfire]
+Dialogue: 0,0:19:20.37,0:19:21.58,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:19:21.62,0:19:22.96,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:19:24.00,0:19:26.09,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:19:27.08,0:19:29.17,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:19:30.34,0:19:31.88,Default,,0,0,0,,Harvey!
+Dialogue: 0,0:19:33.09,0:19:35.18,Default,,0,0,0,,[chemicals bubbling]
+Dialogue: 0,0:19:42.43,0:19:43.56,Default,,0,0,0,,Harvey.
+Dialogue: 0,0:19:44.35,0:19:46.06,Default,,0,0,0,,No!
+Dialogue: 0,0:19:49.52,0:19:52.90,Default,,0,0,0,,(Grace)
+Dialogue: 0,0:19:52.94,0:19:54.27,Default,,0,0,0,,He'll pull through.
+Dialogue: 0,0:19:54.32,0:19:56.78,Default,,0,0,0,,He's lucky
+Dialogue: 0,0:19:56.82,0:19:58.20,Default,,0,0,0,,What about his face?
+Dialogue: 0,0:19:58.24,0:20:00.33,Default,,0,0,0,,That's a different matter.
+Dialogue: 0,0:20:00.37,0:20:02.46,Default,,0,0,0,,A good plastic surgeon
+Dialogue: 0,0:20:02.49,0:20:04.16,Default,,0,0,0,,most of the physical scars.
+Dialogue: 0,0:20:04.20,0:20:07.41,Default,,0,0,0,,I'm more worried
+Dialogue: 0,0:20:09.21,0:20:11.25,Default,,0,0,0,,[fire crackling]
+Dialogue: 0,0:20:14.96,0:20:17.55,Default,,0,0,0,,Looks like Dent's finally
+Dialogue: 0,0:20:17.59,0:20:19.89,Default,,0,0,0,,I wish I could be sure of that.
+Dialogue: 0,0:20:23.14,0:20:25.68,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:20:25.73,0:20:27.82,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:20:30.02,0:20:33.27,Default,,0,0,0,,Now you understand there's
+Dialogue: 0,0:20:33.32,0:20:36.28,Default,,0,0,0,,but I've already scheduled
+Dialogue: 0,0:20:42.49,0:20:43.95,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:20:44.58,0:20:45.75,Default,,0,0,0,,[clatters]
+Dialogue: 0,0:20:45.79,0:20:47.08,Default,,0,0,0,,Give me a mirror.
+Dialogue: 0,0:20:47.12,0:20:48.66,Default,,0,0,0,,Harvey, maybe
+Dialogue: 0,0:20:48.71,0:20:50.34,Default,,0,0,0,,I said give me a mirror!
+Dialogue: 0,0:20:50.37,0:20:51.75,Default,,0,0,0,,Now!
+Dialogue: 0,0:20:53.46,0:20:55.25,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:20:55.30,0:20:56.64,Default,,0,0,0,,[shatters]
+Dialogue: 0,0:21:00.76,0:21:03.85,Default,,0,0,0,,[Harvey screaming]
+Dialogue: 0,0:21:08.77,0:21:11.02,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:21:11.06,0:21:13.31,Default,,0,0,0,,Harvey, what happened?
+Dialogue: 0,0:21:16.03,0:21:17.66,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:21:17.69,0:21:19.53,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:21:20.20,0:21:21.91,Default,,0,0,0,,Ah!
+Dialogue: 0,0:21:26.04,0:21:28.29,Default,,0,0,0,,Goodbye, Grace.
+Dialogue: 0,0:21:28.33,0:21:30.37,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:21:32.42,0:21:34.55,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:21:49.60,0:21:51.81,Default,,0,0,0,,[theme music]
